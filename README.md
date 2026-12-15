@@ -36,10 +36,10 @@ apna-sathee/
 
 ##  Key Technical Features
 
-- ** Client-Side Rank Predictor:** Loads historical JSON cutoff datasets (~30MB) into browser memory, enabling sub-10ms filter responses (by Rank, Category, Quota, Gender, State) without server overhead.
-- ** Context-Aware AI Copilot (`/api/chat`):** Built a FastAPI backend endpoint that scans official JoSAA text chunks for keyword matches to student questions, appending relevant rule snippets into the **DeepSeek API** prompt to generate accurate answers.
-- ** Live Web Comparison Matrix (`/api/compare-verdict`):** Leverages **Tavily Search API** to fetch real-time placement stats (average CTC, highest package) and fee structures for side-by-side college decision verdicts.
-- ** Auth & Tiered Monetization:** Integrated **Firebase Auth** for Google Sign-In, **Cloud Firestore** for user profile & message tracking, and **Razorpay API** for Pro tier upgrades with custom coupon codes.
+- **Client-Side Rank Predictor:** Loads historical JSON cutoff datasets (~30MB) into browser memory, enabling sub-10ms filter responses (by Rank, Category, Quota, Gender, State) without server overhead.
+- **Context-Aware AI Copilot (`/api/chat`):** Built a FastAPI backend endpoint that scans official JoSAA text chunks for keyword matches to student questions, appending relevant rule snippets into the **DeepSeek API** prompt to generate accurate answers.
+- **Live Web Comparison Matrix (`/api/compare-verdict`):** Leverages **Tavily Search API** to fetch real-time placement stats (average CTC, highest package) and fee structures for side-by-side college decision verdicts.
+- **Auth & Tiered Monetization:** Integrated **Firebase Auth** for Google Sign-In, **Cloud Firestore** for user profile & message tracking, and **Razorpay API** for Pro tier upgrades with custom coupon codes.
 
 ---
 
