@@ -12,7 +12,7 @@
 
 ```text
 apna-sathee/
-├── 🌐 frontend/                      # Client-Side SPA (Deployed on Vercel)
+├──  frontend/                      # Client-Side SPA (Deployed on Vercel)
 │   ├── public/                       # Historical Cutoff Datasets (JSON)
 │   │   ├── main_cutoffs.json         # JEE Main cutoffs across NITs/IIITs/GFTIs
 │   │   ├── iit_cutoffs.json          # JEE Advanced cutoffs across IITs
@@ -23,13 +23,13 @@ apna-sathee/
 │   ├── styles.css                    # Responsive glassmorphism styling
 │   └── vercel.json                   # Vercel deployment & routing config
 │
-├── ⚙️ backend/                       # Python AI REST API (Deployed on Render)
+├──  backend/                       # Python AI REST API (Deployed on Render)
 │   ├── server.py                     # FastAPI server, rule matching & LLM routes
 │   ├── josaa_official_rules.json      # Rulebook database for AI context search
 │   ├── counselling_process.json      # Structured counselling process rules
 │   └── requirements.txt              # Python server dependencies
 │
-└── 📄 README.md                      # Project documentation
+└──  README.md                      # Project documentation
 ```
 
 ---
