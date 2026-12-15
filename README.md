@@ -1,10 +1,10 @@
-#  Apna Sathee — AI-Powered JEE & JoSAA Counselling Copilot
+#  Apna Sathee — AI Powered JEE & JoSAA Counselling Copilot
 
 [![FastAPI](https://img.shields.io/badge/FastAPI-Python-009688.svg)](https://fastapi.tiangolo.com/)
 [![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-yellow.svg)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![Firebase](https://img.shields.io/badge/Firebase-Auth%20%26%20Firestore-FFCA28.svg)](https://firebase.google.com/)
 
-> **Apna Sathee** is an AI-powered web application built to assist Indian engineering aspirants during JEE & JoSAA/CSAB counselling. It features an in-memory rank predictor over historical cutoff datasets, a context-aware AI chat copilot trained on official JoSAA rulebooks, and live web-scraped college placement comparisons.
+> **Apna Sathee** is an AI powered web application built to assist Indian engineering aspirants during JEE & JoSAA/CSAB counselling. It features an in memory rank predictor over historical cutoff datasets, a context aware AI chat copilot trained on official JoSAA rulebooks, and live web-scraped college placement comparisons.
 
 ---
 
@@ -16,10 +16,10 @@ apna-sathee/
 │   ├── public/                       # Historical Cutoff Datasets (JSON)
 │   │   ├── main_cutoffs.json         # JEE Main cutoffs across NITs/IIITs/GFTIs
 │   │   ├── iit_cutoffs.json          # JEE Advanced cutoffs across IITs
-│   │   ├── josaa_real_cutoffs.json   # Multi-year historical cutoff database
+│   │   ├── josaa_real_cutoffs.json   # Multi year historical cutoff database
 │   │   └── institutes_master.json    # Institute metadata & state mappings
 │   ├── index.html                    # Dashboard, Rank Predictor & AI Chat UI
-│   ├── script.js                     # In-memory recommendation engine & Firebase logic
+│   ├── script.js                     # In memory recommendation engine & Firebase logic
 │   ├── styles.css                    # Responsive glassmorphism styling
 │   └── vercel.json                   # Vercel deployment & routing config
 │
@@ -36,9 +36,9 @@ apna-sathee/
 
 ##  Key Technical Features
 
-- **Client-Side Rank Predictor:** Loads historical JSON cutoff datasets (~30MB) into browser memory, enabling sub-10ms filter responses (by Rank, Category, Quota, Gender, State) without server overhead.
-- **Context-Aware AI Copilot (`/api/chat`):** Built a FastAPI backend endpoint that scans official JoSAA text chunks for keyword matches to student questions, appending relevant rule snippets into the **DeepSeek API** prompt to generate accurate answers.
-- **Live Web Comparison Matrix (`/api/compare-verdict`):** Leverages **Tavily Search API** to fetch real-time placement stats (average CTC, highest package) and fee structures for side-by-side college decision verdicts.
+- **Client Side Rank Predictor:** Loads historical JSON cutoff datasets (~30MB) into browser memory, enabling sub-10ms filter responses (by Rank, Category, Quota, Gender, State) without server overhead.
+- **Context Aware AI Copilot (`/api/chat`):** Built a FastAPI backend endpoint that scans official JoSAA text chunks for keyword matches to student questions, appending relevant rule snippets into the **DeepSeek API** prompt to generate accurate answers.
+- **Live Web Comparison Matrix (`/api/compare-verdict`):** Leverages **Tavily Search API** to fetch real time placement stats (average CTC, highest package) and fee structures for side by side college decision verdicts.
 - **Auth & Tiered Monetization:** Integrated **Firebase Auth** for Google Sign-In, **Cloud Firestore** for user profile & message tracking, and **Razorpay API** for Pro tier upgrades with custom coupon codes.
 
 ---
